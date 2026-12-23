@@ -5,6 +5,8 @@ Professional Power BI-style dashboards by Mostafa Elsayed — Chief Accountant |
 
 _Dashboard screenshots are included in the full version._
 
+**Portfolio PDF:** `PowerBI-Finance-Dashboard-Portfolio.pdf` — 5-page bilingual portfolio with dashboard screenshots, KPI cards, DAX measures and packages ($49/$99/$149).
+
 ## What you get / هتاخد إيه
 - Executive dashboard: sales, gross profit, expenses, net profit, margin %, invoices, average invoice
 - Slicers/filters: month, channel, category — one filter moves every card and chart
