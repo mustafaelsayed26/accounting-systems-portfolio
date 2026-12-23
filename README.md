@@ -16,7 +16,7 @@
 | 6 | budgeting-forecasting | $39 |
 | 7 | financial-statements | $39 |
 | 8 | cash-flow-treasury | $29 |
-| 9 | month-end-closing-checklist | $19 |
+| 9 | month-end-closing | $19 |
 | 10 | vat-compliance | $29 |
 | 11 | ar-ap-aging | $29 |
 
