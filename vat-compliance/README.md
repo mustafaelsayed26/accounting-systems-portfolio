@@ -1,5 +1,25 @@
 # VAT Compliance Working (Saudi 15%)
 
+## File VAT with confidence
+**Output VAT minus input VAT — calculated cleanly, checked invoice by invoice.** Prepare your Saudi 15% VAT return from clear workings instead of scattered totals.
+
+- Payable or refundable amount calculated automatically, including zero-rated, exempt and imports
+- Invoice checker flags wrong VAT amounts before they reach your return
+- Organized workings you can show an auditor or tax consultant
+- Less time gathering numbers, more confidence when you press submit on ZATCA
+
+**Who is it for?** Saudi businesses and accountants preparing VAT returns who want their workings tidy and defensible.
+
+## قدّم ضريبة القيمة المضافة بثقة
+**ضريبة المخرجات ناقص ضريبة المدخلات — محسوبة بنظافة، ومتشيك عليها فاتورة بفاتورة.** جهّز إقرارك السعودي 15% من شغل منظم بدل إجماليات متبعثرة.
+
+- المبلغ المستحق أو المسترد محسوب تلقائيًا، شامل الصفري والمعفي والواردات
+- فاحص الفواتير بيعلّم على مبالغ الضريبة الغلط قبل ما توصل إقرارك
+- شغل منظم تقدر توريه لمراجع أو مستشار ضريبي
+- وقت أقل في تجميع الأرقام، وثقة أكبر وانت بتدوس إرسال على زاتكا
+
+**لمن هذا القالب؟** للمنشآت والمحاسبين في السعودية اللي بيجهزوا إقرارات القيمة المضافة وعايزين شغلهم مرتب وقابل للدفاع.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
