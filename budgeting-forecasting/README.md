@@ -1,5 +1,25 @@
 # Budgeting & Forecasting
 
+## A budget that actually steers the year
+**Plan the year, then watch it happen.** Compare budget vs actual every month and see your full-year forecast update itself as months close.
+
+- Variances flagged the month they happen — not discovered at year-end
+- Full-year forecast always current: actuals so far plus the remaining budget
+- Gross and net profit calculated automatically, month by month
+- Walk into management meetings with numbers, not opinions
+
+**Who is it for?** Chief accountants, finance managers and owners building their first real budget or upgrading a static one.
+
+## موازنة بتقود السنة فعلًا
+**خطط للسنة، وبعدين تابعها وهي بتحصل.** قارن الموازنة بالفعلي كل شهر وشوف توقع السنة الكاملة بيتحدث لوحده مع إقفال كل شهر.
+
+- الانحرافات بتظهر في شهرها — مش بتتكتشف آخر السنة
+- توقع السنة دايمًا محدّث: الفعلي لحد دلوقتي زائد باقي الموازنة
+- مجمل وصافي الربح محسوبين تلقائيًا، شهر بشهر
+- ادخل اجتماعات الإدارة بأرقام، مش بانطباعات
+
+**لمن هذا القالب؟** لرؤساء الحسابات ومديري المالية وأصحاب الأعمال اللي بيبنوا أول موازنة حقيقية أو بيطوّروا موازنة ثابتة.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
