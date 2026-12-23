@@ -1,5 +1,25 @@
 # Sales Reporting Dashboard
 
+## See what you really sold
+**Gross sales flatter you. Net sales pay the bills.** Paste your invoice lines and get net sales after discounts and returns, by month, channel and category — in one dashboard.
+
+- Know your true net sales and discount percentage, not just the invoice total
+- See which channel and category actually make money, and their share of net
+- Spot a weak month or a discount problem early, while you can still act
+- Management-ready numbers without rebuilding pivot tables every quarter
+
+**Who is it for?** Business owners, sales managers and accountants who export invoices from their system and want a clear sales picture fast.
+
+## شوف إنت بعت إيه بجد
+**إجمالي المبيعات بيجمّلك، وصافي المبيعات هو اللي بيدفع الفواتير.** الصق سطور فواتيرك وخد صافي المبيعات بعد الخصومات والمرتجعات، بالشهر والقناة والفئة — في داشبورد واحدة.
+
+- اعرف صافي مبيعاتك الحقيقي ونسبة الخصومات، مش بس إجمالي الفواتير
+- شوف أنهي قناة وأنهي فئة بيكسبوا فعلًا، ونصيب كل واحدة من الصافي
+- اكتشف الشهر الضعيف أو مشكلة الخصومات بدري، وانت لسه تقدر تتصرف
+- أرقام جاهزة للإدارة من غير ما تعيد بناء جداول محورية كل ربع
+
+**لمن هذا القالب؟** لأصحاب الأعمال ومديري المبيعات والمحاسبين اللي بيصدّروا الفواتير من نظامهم وعايزين صورة مبيعات واضحة بسرعة.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
