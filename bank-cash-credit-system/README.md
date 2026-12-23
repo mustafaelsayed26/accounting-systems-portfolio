@@ -1,5 +1,25 @@
 # Bank, Cash & Credit Accounts System
 
+## Know your real money position — in one file
+**Stop guessing your balance.** Every bank account, cash box and credit card in one workbook: type the movement once and your balance, monthly summary and net position update themselves.
+
+- See every account balance and your true net position at a glance — no more opening five files
+- Catch a missing or duplicated movement the same day, not at month-end
+- Track what each credit card owes you before the due date surprises you
+- Close the month faster: monthly totals by account are already calculated
+
+**Who is it for?** Accountants and business owners juggling several bank accounts, cash and cards who want one clear picture of their money.
+
+## اعرف موقفك المالي الحقيقي — من ملف واحد
+**بطّل تخمّن رصيدك.** كل حسابات البنوك والكاش والكريديت كارد في شيت واحد: اكتب الحركة مرة واحدة والرصيد والملخص الشهري وصافي موقفك يتحدثوا لوحدهم.
+
+- شوف رصيد كل حساب وصافي موقفك الحقيقي في نظرة واحدة — من غير ما تفتح خمس ملفات
+- اكتشف أي حركة ناقصة أو مكررة في نفس اليوم، مش آخر الشهر
+- تابع كل كريديت كارد مستحق عليك إيه قبل ما ميعاد السداد يفاجئك
+- اقفل الشهر أسرع: إجماليات كل حساب شهريًا جاهزة ومحسوبة
+
+**لمن هذا القالب؟** للمحاسبين وأصحاب الأعمال اللي عندهم حسابات بنكية وكاش وكروت كتير وعايزين صورة واحدة واضحة لفلوسهم.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
