@@ -1,5 +1,25 @@
 # AR / AP Aging Reports
 
+## Get paid faster. Pay on time.
+**See exactly who owes you, who you owe, and how late it is.** Receivables and payables aged into clear buckets, so collections and payments stop being guesswork.
+
+- Oldest balances first: chase the 90+ day customers before they become bad debts
+- Supplier due dates visible — protect your reputation and your cash
+- Bucket shares show at a glance how healthy your receivables really are
+- Update one As-of date and every age recalculates
+
+**Who is it for?** Accountants, credit controllers and owners managing customer collections and supplier payments in Excel.
+
+## حصّل أسرع. وادفع في ميعادك.
+**شوف بالظبط مين مديون لك، ومين مديون له، ومتأخر قد إيه.** ذمم مدينة ودائنة متقسمة فئات عمرية واضحة، عشان التحصيل والدفع يبطلوا تخمين.
+
+- الأقدم أولًا: تابع عملاء الـ90+ يوم قبل ما يبقوا ديون معدومة
+- مواعيد استحقاق الموردين ظاهرة — احمي سمعتك وسيولتك
+- نسب الفئات بتوريك في نظرة واحدة صحة ذممك المدينة فعلًا
+- حدّث تاريخ «حتى» واحد وكل الأعمار تتحسب من جديد
+
+**لمن هذا القالب؟** للمحاسبين ومسؤولي الائتمان والملاك اللي بيديروا تحصيل العملاء ودفعات الموردين على إكسل.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
