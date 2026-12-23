@@ -1,5 +1,25 @@
 # Month-End & Year-End Closing Checklist
 
+## Close the month on time, every month
+**No more forgotten steps and late reports.** A ready closing checklist with owner, due date and completion percentage — so everyone knows what is done and what is late.
+
+- 15 standard closing tasks ready to use from day one
+- Overdue tasks highlighted automatically — chase the right person, not everyone
+- Completion % shows management exactly where closing stands
+- Copy it each month; add inventory and audit tasks at year-end
+
+**Who is it for?** Chief accountants and finance teams who want a disciplined, repeatable month-end and year-end close.
+
+## اقفل الشهر في ميعاده، كل شهر
+**مفيش خطوات بتتنسي ولا تقارير بتتأخر.** قائمة إقفال جاهزة بالمسؤول وميعاد الاستحقاق ونسبة الإنجاز — عشان كل واحد يعرف إيه خلص وإيه متأخر.
+
+- 15 مهمة إقفال قياسية جاهزة للاستخدام من أول يوم
+- المهام المتأخرة بتتعلّم تلقائيًا — تابع الشخص الصح، مش الكل
+- نسبة الإنجاز بتوري الإدارة الإقفال واصل لفين بالظبط
+- انسخها كل شهر، وضيف مهام الجرد والمراجعة آخر السنة
+
+**لمن هذا القالب؟** لرؤساء الحسابات وفرق المالية اللي عايزين إقفال شهري وسنوي منضبط وبيتكرر بنفس الجودة.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
