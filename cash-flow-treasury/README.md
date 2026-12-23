@@ -1,5 +1,25 @@
 # Cash Flow & Treasury — 13-Week Forecast
 
+## Never run out of cash by surprise
+**Profit is opinion, cash is fact.** A rolling 13-week forecast shows exactly which week money gets tight — while you still have time to act.
+
+- See your closing cash balance for the next 13 weeks, rolling forward automatically
+- Minimum-balance and negative-week warnings before payroll day becomes a crisis
+- Plan supplier payments, salaries and collections around real cash, not hope
+- Treasury decisions backed by a weekly picture owners understand
+
+**Who is it for?** Treasury managers, chief accountants and owners who need to protect liquidity week by week.
+
+## ما تخلصش سيولتك على غفلة
+**الربح رأي، والكاش حقيقة.** توقع متجدد لـ13 أسبوع بيوريك بالظبط أنهي أسبوع الفلوس هتضيق فيه — وانت لسه عندك وقت تتصرف.
+
+- شوف رصيد الكاش الختامي للـ13 أسبوع الجايين، بيترحّل تلقائيًا
+- تحذيرات الحد الأدنى والأسابيع السالبة قبل ما يوم المرتبات يبقى أزمة
+- خطط دفعات الموردين والمرتبات والتحصيل على كاش حقيقي، مش على أمل
+- قرارات خزينة مدعومة بصورة أسبوعية الملاك يفهموها
+
+**لمن هذا القالب؟** لمديري الخزينة ورؤساء الحسابات والملاك اللي محتاجين يحموا السيولة أسبوع بأسبوع.
+
 ![Screenshot](screenshots/screenshot-1.png)
 
 ## The Problem
